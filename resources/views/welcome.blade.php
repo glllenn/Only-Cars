@@ -4,7 +4,7 @@
 
 @section('content')
 
-<!-- Hero Section -->
+{{-- <!-- Hero Section -->
 <section class="relative w-full h-screen text-white">
   <div class="absolute inset-0">
     <video autoplay loop muted playsinline class="w-full h-full object-cover">
@@ -12,7 +12,7 @@
       Browser kamu tidak mendukung video.
     </video>
     <div class="absolute inset-0 bg-black/40"></div>
-  </div>
+  </div> --}}
 
   <div class="relative z-10 h-full flex flex-col md:flex-row items-center md:items-start justify-center md:justify-between px-6 lg:px-20">
     <div class="max-w-xl space-y-4 md:mt-32" data-aos="fade-right">
